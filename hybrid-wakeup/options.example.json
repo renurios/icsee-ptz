@@ -1,0 +1,8 @@
+{
+  "cameras": [
+    {"name": "camera_a", "serial": "0000000000000000"}
+  ],
+  "router_peer": "192.0.2.1",
+  "cloud_endpoints": [],
+  "cloud_helper": "input_boolean.icsee_cloud_forwarding"
+}
