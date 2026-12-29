@@ -1,0 +1,5 @@
+options.json
+__pycache__/
+*.pyc
+*.pem
+*.key
